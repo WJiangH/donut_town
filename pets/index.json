@@ -58,6 +58,38 @@
       "walk": "/assets/pets/pet-unicorn/walk-v1.png",
       "sit": "/assets/pets/pet-unicorn/sit-v1.png",
       "portrait": "/assets/pets/pet-unicorn/portrait-v1.png"
+    },
+    {
+      "id": "pet-bunny",
+      "name": "Bunny",
+      "manifest": "/pets/pet-bunny.json",
+      "walk": "/assets/pets/pet-bunny/walk-v1.png",
+      "sit": "/assets/pets/pet-bunny/sit-v1.png",
+      "portrait": "/assets/pets/pet-bunny/portrait-v1.png"
+    },
+    {
+      "id": "pet-red-panda",
+      "name": "Red Panda",
+      "manifest": "/pets/pet-red-panda.json",
+      "walk": "/assets/pets/pet-red-panda/walk-v1.png",
+      "sit": "/assets/pets/pet-red-panda/sit-v1.png",
+      "portrait": "/assets/pets/pet-red-panda/portrait-v1.png"
+    },
+    {
+      "id": "pet-penguin",
+      "name": "Penguin",
+      "manifest": "/pets/pet-penguin.json",
+      "walk": "/assets/pets/pet-penguin/walk-v1.png",
+      "sit": "/assets/pets/pet-penguin/sit-v1.png",
+      "portrait": "/assets/pets/pet-penguin/portrait-v1.png"
+    },
+    {
+      "id": "pet-dragon",
+      "name": "Baby Dragon",
+      "manifest": "/pets/pet-dragon.json",
+      "walk": "/assets/pets/pet-dragon/walk-v1.png",
+      "sit": "/assets/pets/pet-dragon/sit-v1.png",
+      "portrait": "/assets/pets/pet-dragon/portrait-v1.png"
     }
   ]
 }

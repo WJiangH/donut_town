@@ -73,6 +73,46 @@
       "category": "pets"
     },
     {
+      "id": "pet-bunny",
+      "kind": "pet",
+      "name": "Bunny",
+      "price": 50,
+      "swatch": "#e8bd94",
+      "blurb": "A lop-eared bunny with a cotton tail.",
+      "thumb": "/assets/pets/pet-bunny/portrait-v1.png",
+      "category": "pets"
+    },
+    {
+      "id": "pet-red-panda",
+      "kind": "pet",
+      "name": "Red Panda",
+      "price": 50,
+      "swatch": "#c8643c",
+      "blurb": "A rusty little explorer with a ringed tail.",
+      "thumb": "/assets/pets/pet-red-panda/portrait-v1.png",
+      "category": "pets"
+    },
+    {
+      "id": "pet-penguin",
+      "kind": "pet",
+      "name": "Penguin",
+      "price": 50,
+      "swatch": "#514a66",
+      "blurb": "Waddles along on tiny orange feet.",
+      "thumb": "/assets/pets/pet-penguin/portrait-v1.png",
+      "category": "pets"
+    },
+    {
+      "id": "pet-dragon",
+      "kind": "pet",
+      "name": "Baby Dragon",
+      "price": 50,
+      "swatch": "#6fae98",
+      "blurb": "Small wings, golden horns, no fire indoors.",
+      "thumb": "/assets/pets/pet-dragon/portrait-v1.png",
+      "category": "pets"
+    },
+    {
       "id": "deco-fern",
       "kind": "decoration",
       "name": "Potted fern",

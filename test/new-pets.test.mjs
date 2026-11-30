@@ -13,20 +13,24 @@ function pngSize(path) {
   return [png.readUInt32BE(16), png.readUInt32BE(20)];
 }
 
-test('named pets are purchasable for 20 donuts and have complete game art', () => {
+test('named pets are purchasable at their listed price and have complete game art', () => {
   const catalog = loadCatalog();
-  for (const [id, name] of [
-    ['pet-princess-leia', 'Princess Leia'],
-    ['pet-dasher', 'Dasher'],
-    ['pet-chewy', 'Chewy'],
-    ['pet-unicorn', 'Unicorn']
+  for (const [id, name, price] of [
+    ['pet-princess-leia', 'Princess Leia', 20],
+    ['pet-dasher', 'Dasher', 20],
+    ['pet-chewy', 'Chewy', 20],
+    ['pet-unicorn', 'Unicorn', 20],
+    ['pet-bunny', 'Bunny', 50],
+    ['pet-red-panda', 'Red Panda', 50],
+    ['pet-penguin', 'Penguin', 50],
+    ['pet-dragon', 'Baby Dragon', 50]
   ]) {
     const item = catalog.items.find(entry => entry.id === id);
     const index = petIndex.items.find(entry => entry.id === id);
-    assert.deepEqual([item?.name, item?.price, item?.kind, item?.category], [name, 20, 'pet', 'pets']);
+    assert.deepEqual([item?.name, item?.price, item?.kind, item?.category], [name, price, 'pet', 'pets']);
     assert.equal(index?.name, name);
     const manifest = JSON.parse(readFileSync(new URL(index.manifest.slice(1), root)));
-    assert.deepEqual([manifest.id, manifest.name, manifest.price], [id, name, 20]);
+    assert.deepEqual([manifest.id, manifest.name, manifest.price], [id, name, price]);
     assert.equal(manifest.walk.frames.length, 9);
     assert.equal(manifest.sit.frames.length, 3);
     for (const [asset, expectedWidth, expectedHeight] of [
@@ -34,7 +38,7 @@ test('named pets are purchasable for 20 donuts and have complete game art', () =
       [index.sit, manifest.sit.imageWidth, manifest.sit.imageHeight],
       [index.portrait, manifest.portrait.imageWidth, manifest.portrait.imageHeight]
     ]) assert.deepEqual(pngSize(asset), [expectedWidth, expectedHeight]);
-    assert.equal(checkPurchase({ item, purse: { owned: [] }, earned: 19 }).error, 'not_enough_donuts');
-    assert.equal(checkPurchase({ item, purse: { owned: [] }, earned: 20 }).ok, true);
+    assert.equal(checkPurchase({ item, purse: { owned: [] }, earned: price - 1 }).error, 'not_enough_donuts');
+    assert.equal(checkPurchase({ item, purse: { owned: [] }, earned: price }).ok, true);
   }
 });

@@ -1,0 +1,132 @@
+{
+  "id": "pet-red-panda",
+  "kind": "pet",
+  "name": "Red Panda",
+  "price": 50,
+  "swatch": "#c8643c",
+  "blurb": "A rusty little explorer with a ringed tail.",
+  "gait": "trot",
+  "displayHeight": 44,
+  "version": 1,
+  "animationStatus": "generated-reviewed",
+  "walk": {
+    "imageWidth": 1254,
+    "imageHeight": 1254,
+    "frameHeight": 300,
+    "frames": [
+      [
+        0,
+        0,
+        418,
+        418
+      ],
+      [
+        418,
+        0,
+        418,
+        418
+      ],
+      [
+        836,
+        0,
+        418,
+        418
+      ],
+      [
+        0,
+        418,
+        418,
+        418
+      ],
+      [
+        418,
+        418,
+        418,
+        418
+      ],
+      [
+        836,
+        418,
+        418,
+        418
+      ],
+      [
+        0,
+        836,
+        418,
+        418
+      ],
+      [
+        418,
+        836,
+        418,
+        418
+      ],
+      [
+        836,
+        836,
+        418,
+        418
+      ]
+    ],
+    "url": "/assets/pets/pet-red-panda/walk-v1.png",
+    "loop": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameMs": 130,
+    "rows": [
+      "down",
+      "right",
+      "up"
+    ],
+    "columns": [
+      "stepA",
+      "neutral",
+      "stepB"
+    ],
+    "mirrorRightForLeft": true
+  },
+  "sit": {
+    "imageWidth": 1254,
+    "imageHeight": 418,
+    "frameHeight": 300,
+    "frames": [
+      [
+        0,
+        0,
+        418,
+        418
+      ],
+      [
+        418,
+        0,
+        418,
+        418
+      ],
+      [
+        836,
+        0,
+        418,
+        418
+      ]
+    ],
+    "url": "/assets/pets/pet-red-panda/sit-v1.png",
+    "rows": [
+      "sit"
+    ],
+    "columns": [
+      "down",
+      "right",
+      "up"
+    ],
+    "mirrorRightForLeft": true
+  },
+  "portrait": {
+    "url": "/assets/pets/pet-red-panda/portrait-v1.png",
+    "imageWidth": 346,
+    "imageHeight": 346
+  }
+}
