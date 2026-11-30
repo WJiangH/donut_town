@@ -50,6 +50,14 @@
       "walk": "/assets/pets/pet-chewy/walk-v1.png",
       "sit": "/assets/pets/pet-chewy/sit-v1.png",
       "portrait": "/assets/pets/pet-chewy/portrait-v1.png"
+    },
+    {
+      "id": "pet-unicorn",
+      "name": "Unicorn",
+      "manifest": "/pets/pet-unicorn.json",
+      "walk": "/assets/pets/pet-unicorn/walk-v1.png",
+      "sit": "/assets/pets/pet-unicorn/sit-v1.png",
+      "portrait": "/assets/pets/pet-unicorn/portrait-v1.png"
     }
   ]
 }

@@ -13,12 +13,13 @@ function pngSize(path) {
   return [png.readUInt32BE(16), png.readUInt32BE(20)];
 }
 
-test('named photo pets are purchasable for 20 donuts and have complete game art', () => {
+test('named pets are purchasable for 20 donuts and have complete game art', () => {
   const catalog = loadCatalog();
   for (const [id, name] of [
     ['pet-princess-leia', 'Princess Leia'],
     ['pet-dasher', 'Dasher'],
-    ['pet-chewy', 'Chewy']
+    ['pet-chewy', 'Chewy'],
+    ['pet-unicorn', 'Unicorn']
   ]) {
     const item = catalog.items.find(entry => entry.id === id);
     const index = petIndex.items.find(entry => entry.id === id);

@@ -1,0 +1,132 @@
+{
+  "id": "pet-unicorn",
+  "kind": "pet",
+  "name": "Unicorn",
+  "price": 20,
+  "swatch": "#f0b6d2",
+  "blurb": "A pastel-maned foal with a golden horn.",
+  "gait": "trot",
+  "displayHeight": 48,
+  "version": 1,
+  "animationStatus": "generated-reviewed",
+  "walk": {
+    "imageWidth": 1254,
+    "imageHeight": 1254,
+    "frameHeight": 300,
+    "frames": [
+      [
+        0,
+        0,
+        418,
+        418
+      ],
+      [
+        418,
+        0,
+        418,
+        418
+      ],
+      [
+        836,
+        0,
+        418,
+        418
+      ],
+      [
+        0,
+        418,
+        418,
+        418
+      ],
+      [
+        418,
+        418,
+        418,
+        418
+      ],
+      [
+        836,
+        418,
+        418,
+        418
+      ],
+      [
+        0,
+        836,
+        418,
+        418
+      ],
+      [
+        418,
+        836,
+        418,
+        418
+      ],
+      [
+        836,
+        836,
+        418,
+        418
+      ]
+    ],
+    "url": "/assets/pets/pet-unicorn/walk-v1.png",
+    "loop": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameMs": 130,
+    "rows": [
+      "down",
+      "right",
+      "up"
+    ],
+    "columns": [
+      "stepA",
+      "neutral",
+      "stepB"
+    ],
+    "mirrorRightForLeft": true
+  },
+  "sit": {
+    "imageWidth": 1254,
+    "imageHeight": 418,
+    "frameHeight": 300,
+    "frames": [
+      [
+        0,
+        0,
+        418,
+        418
+      ],
+      [
+        418,
+        0,
+        418,
+        418
+      ],
+      [
+        836,
+        0,
+        418,
+        418
+      ]
+    ],
+    "url": "/assets/pets/pet-unicorn/sit-v1.png",
+    "rows": [
+      "sit"
+    ],
+    "columns": [
+      "down",
+      "right",
+      "up"
+    ],
+    "mirrorRightForLeft": true
+  },
+  "portrait": {
+    "url": "/assets/pets/pet-unicorn/portrait-v1.png",
+    "imageWidth": 404,
+    "imageHeight": 404
+  }
+}

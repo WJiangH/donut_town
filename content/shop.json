@@ -63,6 +63,16 @@
       "category": "pets"
     },
     {
+      "id": "pet-unicorn",
+      "kind": "pet",
+      "name": "Unicorn",
+      "price": 20,
+      "swatch": "#f0b6d2",
+      "blurb": "A pastel-maned foal with a golden horn.",
+      "thumb": "/assets/pets/pet-unicorn/portrait-v1.png",
+      "category": "pets"
+    },
+    {
       "id": "deco-fern",
       "kind": "decoration",
       "name": "Potted fern",
